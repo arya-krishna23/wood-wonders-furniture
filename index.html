@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bootstrap -->
+     <!-- css -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+     <!-- script -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+     <!-- fontawsome  -->
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- favicon  -->
+    <link rel="icon" type="image/png" href="https://marketplace.canva.com/EAFoPAhv_Gw/1/0/400w/canva-beige-brown-blue-chair-modern-furniture-logo-_W7n4p_O00o.jpg">
+    <!-- googlefonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Concert+One&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Pacifico&family=Playwrite+AU+NSW:wght@100..400&display=swap" rel="stylesheet">
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+         font-family: "Mozilla Headline", sans-serif;
+    }
+</style>
+</head>
+<body>
+    <!-- Header -->
+
+    <nav class="navbar navbar-light bg-dark p-3 fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light" href="#">
+      <i class="fa-solid fa-couch fa-bounce me-2"></i>
+      Wood-Wonders
+    </a>
+  </div>
+</nav>
+
+    <!-- Banner -->
+
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img height="600px" src="data:image/webp;base64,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" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img height="600px" src="https://static.vecteezy.com/system/resources/previews/015/939/382/non_2x/banner-with-modern-furniture-and-copy-space-for-your-advertisement-text-or-logo-furniture-store-interior-details-furnishings-sale-or-interior-project-concept-template-with-free-space-3d-rendering-photo.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img height="600px" src="https://mir-s3-cdn-cf.behance.net/projects/max_808/6c94cc122943289.Y3JvcCwyODA3LDIxOTYsMCww.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+
+    <!-- Content -->
+     <div class="row m-4 p-4">
+        <div class="col-3">
+            <div class="card shadow" style="width: 18rem;">
+  <img src="https://www.realsimple.com/thmb/Y1-yOFqoCkVTcdlyIHiD0bDmn04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/furniture-trends-2023-freelance-roundup-tout-e8aa7574166e45e491e95abdee770e9d.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dinning Table</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-warning">Add to Cart</a>
+  </div>
+</div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+        </div>
+        <div class="col-3">
+            <div class="card shadow" style="width: 18rem;">
+  <img src="https://www.realsimple.com/thmb/Y1-yOFqoCkVTcdlyIHiD0bDmn04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/furniture-trends-2023-freelance-roundup-tout-e8aa7574166e45e491e95abdee770e9d.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dinning Table</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-warning">Add to Cart</a>
+  </div>
+</div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+        </div>
+        <div class="col-3">
+            <div class="card shadow" style="width: 18rem;">
+  <img src="https://www.realsimple.com/thmb/Y1-yOFqoCkVTcdlyIHiD0bDmn04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/furniture-trends-2023-freelance-roundup-tout-e8aa7574166e45e491e95abdee770e9d.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dinning Table</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-warning">Add to Cart</a>
+  </div>
+</div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+        </div>
+        <div class="col-3">
+            <div class="card shadow" style="width: 18rem;">
+  <img src="https://www.realsimple.com/thmb/Y1-yOFqoCkVTcdlyIHiD0bDmn04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/furniture-trends-2023-freelance-roundup-tout-e8aa7574166e45e491e95abdee770e9d.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Dinning Table</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-warning">Add to Cart</a>
+  </div>
+</div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+           <div class="col-3"></div>
+        </div>
+     </div>
+
+    <!-- Footer -->
+     <footer class="bg-body-tertiary text-center">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #0082ca;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #333333;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2020 Copyright:
+    <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+</body>
+</html>
